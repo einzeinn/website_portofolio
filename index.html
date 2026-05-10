@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>quiiplle — Creative AI Engineer</title>
+  <meta name="description"
+    content="Portfolio of M. Rifki Haipal — Creative AI Engineer & Indie Builder specializing in AI integration, computer vision, and mobile development." />
+  <meta property="og:title" content="quiiplle — Creative AI Engineer & Indie Builder" />
+  <meta property="og:description" content="Building experimental AI products and futuristic interfaces." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise-overlay"></div>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#projects">PROJECTS</a>
+    <a href="#lab">LAB</a>
+    <a href="#contact">CONTACT</a>
+    <div class="mobile-menu__status"><span class="status-dot"></span>OPEN TO WORK</div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo">quiiplle</div>
+    <ul class="nav__links">
+      <li><a href="#projects">PROJ</a></li>
+      <li><a href="#lab">LAB</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+    <div class="nav__status"><span class="status-dot"></span>OPEN TO WORK</div>
+    <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+
+    <div class="hero__content">
+      <div class="hero__label">
+        <span class="tag">// M. RIFKI HAIPAL</span>
+        <span class="tag tag--outline">JAKARTA, ID</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__title-line" data-line="1">CREATIVE</span>
+        <span class="hero__title-line" data-line="2">AI ENGINEER</span>
+        <span class="hero__title-line hero__title-line--accent" data-line="3">& INDIE BUILDER</span>
+      </h1>
+
+      <p class="hero__sub">
+        I build experimental AI products and futuristic interfaces<br>that combine creative design with practical
+        engineering.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">VIEW PROJECTS</a>
+        <a href="#contact" class="btn btn--ghost">CONTACT</a>
+      </div>
+
+      <div class="hero__stack">
+        <span>Python</span><span>OpenAI API</span><span>Gemini
+          API</span><span>YOLOv8</span><span>RAG</span><span>Kotlin</span>
+      </div>
+    </div>
+
+    <!-- LINE ART MONITOR -->
+    <div class="hero__visual">
+      <svg class="monitor-svg" viewBox="0 0 420 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Monitor outer frame -->
+        <rect class="draw" x="20" y="10" width="380" height="250" rx="8" stroke="var(--accent)" stroke-width="1.5"
+          fill="none" />
+        <!-- Monitor inner bezel -->
+        <rect class="draw delay-1" x="34" y="24" width="352" height="222" rx="4" stroke="var(--fg-muted)"
+          stroke-width="0.8" fill="none" stroke-dasharray="4 4" />
+        <!-- Screen area -->
+        <rect class="draw delay-2" x="44" y="34" width="332" height="202" rx="2" stroke="var(--accent)"
+          stroke-width="0.6" fill="var(--screen-fill)" />
+
+        <!-- Screen content: code lines -->
+        <g class="screen-content">
+          <text x="56" y="62" class="code-text code-comment">// initialize AI vision module</text>
+          <text x="56" y="82" class="code-text">
+            <tspan class="code-kw">import</tspan>
+            <tspan class="code-str">cv2</tspan>
+            <tspan>, </tspan>
+            <tspan class="code-str">torch</tspan>
+          </text>
+          <text x="56" y="102" class="code-text">
+            <tspan class="code-kw">model</tspan> = <tspan class="code-fn">YOLO</tspan>(<tspan class="code-str">
+              'yolov8n.pt'</tspan>)
+          </text>
+          <text x="56" y="122" class="code-text code-comment">// run inference</text>
+          <text x="56" y="142" class="code-text">
+            <tspan class="code-kw">results</tspan> = <tspan class="code-fn">model</tspan>.<tspan class="code-fn">predict
+            </tspan>(source)
+          </text>
+          <text x="56" y="162" class="code-text code-comment">// stream output</text>
+          <text x="56" y="182" class="code-text">
+            <tspan class="code-kw">for</tspan> r <tspan class="code-kw">in</tspan> results:
+          </text>
+          <text x="72" y="202" class="code-text"> r.<tspan class="code-fn">plot</tspan>() <tspan class="code-comment">//
+              render boxes</tspan></text>
+          <!-- Blinking cursor -->
+          <rect class="cursor" x="56" y="212" width="8" height="14" rx="1" fill="var(--accent)" />
+        </g>
+
+        <!-- Corner decorations -->
+        <line class="draw delay-3" x1="20" y1="30" x2="5" y2="30" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="5" y1="10" x2="5" y2="30" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="380" y1="30" x2="395" y2="30" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="395" y1="10" x2="395" y2="30" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="20" y1="240" x2="5" y2="240" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="5" y1="260" x2="5" y2="240" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="380" y1="240" x2="395" y2="240" stroke="var(--accent-2)" stroke-width="1" />
+        <line class="draw delay-3" x1="395" y1="260" x2="395" y2="240" stroke="var(--accent-2)" stroke-width="1" />
+
+        <!-- Monitor neck -->
+        <path class="draw delay-2" d="M190 260 L180 300 L240 300 L230 260Z" stroke="var(--fg-muted)" stroke-width="1.2"
+          fill="none" />
+        <!-- Monitor base -->
+        <line class="draw delay-2" x1="150" y1="300" x2="270" y2="300" stroke="var(--fg-muted)" stroke-width="2" />
+        <line class="draw delay-2" x1="140" y1="304" x2="280" y2="304" stroke="var(--fg-muted)" stroke-width="1" />
+
+        <!-- Floating decorative elements -->
+        <circle class="float-el" cx="390" cy="20" r="6" stroke="var(--accent-2)" stroke-width="1" fill="none" />
+        <rect class="float-el float-el--2" x="10" y="280" width="12" height="12" stroke="var(--accent)" stroke-width="1"
+          fill="none" transform="rotate(15 16 286)" />
+        <polygon class="float-el float-el--3" points="400,280 410,300 390,300" stroke="var(--accent-2)" stroke-width="1"
+          fill="none" />
+      </svg>
+    </div>
+
+    <!-- scroll hint -->
+    <div class="hero__scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-strip__inner">
+      <span class="m-accent">◆</span><span>CREATIVE AI</span><span class="m-violet">◆</span><span>INDIE
+        BUILDER</span><span class="m-accent">◆</span><span>VIBECODER</span><span class="m-violet">◆</span><span>MOBILE
+        DEV</span><span class="m-accent">◆</span><span>PYTHON</span><span
+        class="m-violet">◆</span><span>KOTLIN</span><span class="m-accent">◆</span><span>OPEN AI</span><span
+        class="m-violet">◆</span><span>GEMINI</span>
+      <span class="m-accent">◆</span><span>CREATIVE AI</span><span class="m-violet">◆</span><span>INDIE
+        BUILDER</span><span class="m-accent">◆</span><span>VIBECODER</span><span class="m-violet">◆</span><span>MOBILE
+        DEV</span><span class="m-accent">◆</span><span>PYTHON</span><span
+        class="m-violet">◆</span><span>KOTLIN</span><span class="m-accent">◆</span><span>OPEN AI</span><span
+        class="m-violet">◆</span><span>GEMINI</span>
+    </div>
+  </div>
+
+  <!-- PROJECTS — Player Select -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-label">// 01</span>
+      <h2 class="section-title">PLAYER SELECT<span class="blink">_</span></h2>
+    </div>
+
+    <div class="projects__grid">
+      <article class="project-card">
+        <div class="project-card__img">
+          <div class="project-card__placeholder"><span>AI_VISION</span></div>
+          <span class="project-card__status project-card__status--live">LIVE</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">AI Vision Assistant</h3>
+          <p class="project-card__desc">Real-time scene analysis app that combines YOLOv8 object detection with Google
+            Gemini AI — describes what's happening in front of your webcam, live.</p>
+          <div class="project-card__tags">
+            <span class="chip">YOLOv8</span>
+            <span class="chip">Gemini API</span>
+            <span class="chip">OpenCV</span>
+            <span class="chip">Python</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/einzeinn/ai-vision-assistant" class="btn btn--xs btn--ghost">GITHUB</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__img">
+          <div class="project-card__placeholder"><span>AI_PDF</span></div>
+          <span class="project-card__status project-card__status--live">LIVE</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">AI PDF Chat</h3>
+          <p class="project-card__desc">Chat with any PDF using a local LLM. Converts document content into vector
+            embeddings and retrieves the most relevant context per question — fully offline.</p>
+          <div class="project-card__tags">
+            <span class="chip">RAG</span>
+            <span class="chip">Ollama</span>
+            <span class="chip">LangChain</span>
+            <span class="chip">Python</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/einzeinn/ai-pdf-chat" class="btn btn--xs btn--ghost">GITHUB</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card"
+        style="grid-column: 1 / -1; display: flex; flex-direction: column; overflow: hidden; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);">
+        <div class="project-card__img"
+          style="height: 200px; display: flex; align-items: center; justify-content: center; overflow: hidden; position: relative; border-bottom: 1px solid var(--border); border-radius: var(--radius) var(--radius) 0 0; background-color: var(--bg-card);">
+
+          <span class="project-card__status project-card__status--live"
+            style="position: absolute; top: 12px; right: 12px; z-index: 2;">LIVE</span>
+
+          <img class="project-card__logo project-card__logo--insomnia" src="assets/projects/insomnia_thumbnile-2.svg"
+            alt="Insomnia Care logo">
+
+        </div>
+
+        <div class="project-card__body" style="padding: 32px;">
+          <h3 class="project-card__title" style="font-size: 24px; margin-bottom: 12px;">Insomnia Care</h3>
+
+          <p class="project-card__desc" style="font-size: 14px; max-width: 800px;">
+            Insomnia Care is a native Android app that helps users overcome insomnia using Stimulus Control Therapy and
+            CBT-I methods. Built with clean Kotlin architecture, the app guides users through a 15-minute therapy loop
+            with automatic sleep detection. All data is stored locally with AES-256 encryption — no cloud, no risk.
+          </p>
+
+          <div style="display: flex; gap: 20px; margin: 24px 0; flex-wrap: wrap;">
+            <div
+              style="flex: 1; min-width: 280px; background: rgba(255,255,255,0.02); padding: 20px; border: 1px solid var(--border); border-radius: var(--radius);">
+              <h4 style="color: var(--accent); margin-bottom: 10px; font-family: var(--font-mono); font-size: 12px;">>
+                System_Integration</h4>
+              <p class="project-card__desc" style="margin: 0;">Built to live inside Android, not on top of it. Reads and
+                writes sleep data directly to Health Connect, syncing with Samsung, Fitbit, Garmin, and more — while
+                keeping all user data encrypted on-device.</p>
+            </div>
+            <div
+              style="flex: 1; min-width: 280px; background: rgba(255,255,255,0.02); padding: 20px; border: 1px solid var(--border); border-radius: var(--radius);">
+              <h4 style="color: var(--accent-3); margin-bottom: 10px; font-family: var(--font-mono); font-size: 12px;">>
+                Efficiency_&_Trust</h4>
+              <p class="project-card__desc" style="margin: 0;">Engineered for efficiency and trust. At just 2MB, the APK
+                delivers a full-featured therapy experience without bloat — while AES-256-GCM encryption ensures every
+                sleep record stays private, on-device, and unreachable by third parties.</p>
+            </div>
+          </div>
+
+          <!-- Screenshots Gallery -->
+          <div style="margin-bottom: 32px;">
+            <h4 style="color: var(--fg); margin-bottom: 12px; font-family: var(--font-mono); font-size: 12px;">>
+              App_Preview</h4>
+            <div
+              style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; max-width: 800px;">
+              <div
+                style="border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-2); position: relative;"
+                class="project-card__img-hover">
+                <img src="assets/projects/insomnia-1.jpg" alt="Therapy Screen"
+                  style="width: 100%; height: auto; display: block; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;"
+                  onmouseover="this.style.opacity='1'; this.style.transform='scale(1.02)'"
+                  onmouseout="this.style.opacity='0.85'; this.style.transform='scale(1)'">
+              </div>
+              <div
+                style="border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-2); position: relative;"
+                class="project-card__img-hover">
+                <img src="assets/projects/insomnia-2.jpg" alt="Sleep Log"
+                  style="width: 100%; height: auto; display: block; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;"
+                  onmouseover="this.style.opacity='1'; this.style.transform='scale(1.02)'"
+                  onmouseout="this.style.opacity='0.85'; this.style.transform='scale(1)'">
+              </div>
+              <div
+                style="border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-2); position: relative;"
+                class="project-card__img-hover">
+                <img src="assets/projects/insomnia-3.jpg" alt="Sleep Analytics"
+                  style="width: 100%; height: auto; display: block; opacity: 0.85; transition: opacity 0.3s, transform 0.3s;"
+                  onmouseover="this.style.opacity='1'; this.style.transform='scale(1.02)'"
+                  onmouseout="this.style.opacity='0.85'; this.style.transform='scale(1)'">
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 24px;">
+            <h4 style="color: var(--accent-warn); margin-bottom: 8px; font-family: var(--font-mono); font-size: 12px;">>
+              The_Challenge</h4>
+            <p class="project-card__desc"
+              style="border-left: 2px solid var(--accent-warn); padding-left: 16px; font-style: italic;">
+              "Menurutku yang paling sulit tuh pas debugging Health Connect dan penyesuaian UI/UX yang beberapa kali aku
+              redesign biar harmoni konsep dan penggunaan aplikasinya selaras dan terasa natural."
+            </p>
+          </div>
+
+          <div style="margin-bottom: 24px;">
+            <h4 style="color: var(--fg); margin-bottom: 12px; font-family: var(--font-mono); font-size: 12px;">>
+              Tech_Stack</h4>
+            <div class="project-card__tags">
+              <span class="tag">Kotlin (Native)</span>
+              <span class="tag">MVVM + Clean Arch</span>
+              <span class="tag">Dagger Hilt</span>
+              <span class="tag">Room Database</span>
+              <span class="tag">Coroutines + Flow</span>
+              <span class="tag">WorkManager</span>
+              <span class="tag">Health Connect API</span>
+              <span class="tag">EncryptedSharedPreferences</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 32px;">
+            <div
+              style="background: #050505; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 800px;">
+              <div
+                style="background: rgba(255,255,255,0.05); padding: 8px 16px; font-size: 11px; color: var(--fg-muted); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between;">
+                <span>MainActivity.kt</span>
+                <span>_ □ x</span>
+              </div>
+              <pre
+                style="padding: 16px; font-size: 11px; overflow-x: auto; color: #a6accd; line-height: 1.6; font-family: var(--font-mono); margin: 0;">
+<span style="color: #89ddff;">package</span> com.insomnia.care
+
+<span style="color: #89ddff;">import</span> android.os.Bundle
+<span style="color: #89ddff;">import</span> androidx.appcompat.app.AppCompatActivity
+<span style="color: #89ddff;">import</span> dagger.hilt.android.AndroidEntryPoint
+
+<span style="color: #f07178;">@AndroidEntryPoint</span>
+<span style="color: #89ddff;">class</span> <span style="color: #ffcb6b;">MainActivity</span> : <span style="color: #ffcb6b;">AppCompatActivity</span>() {
+    <span style="color: #89ddff;">override fun</span> onCreate(savedInstanceState: <span style="color: #ffcb6b;">Bundle</span>?) {
+        <span style="color: #676e95; font-style: italic;">// FIX BUG 2: Override seleksi tab untuk mereset backstack (tidak nyangkut di Settings)</span>
+        binding.bottomNav.setOnItemSelectedListener { item ->
+            <span style="color: #89ddff;">val</span> builder = <span style="color: #ffcb6b;">NavOptions.Builder</span>()
+                .setLaunchSingleTop(<span style="color: #89ddff;">true</span>)
+                .setRestoreState(<span style="color: #89ddff;">false</span>) <span style="color: #676e95; font-style: italic;">// &lt;- Kunci agar state tab direset</span>
+                .setPopUpTo(
+                    navController.graph.startDestinationId,
+                    inclusive = <span style="color: #89ddff;">false</span>,
+                    saveState = <span style="color: #89ddff;">false</span> <span style="color: #676e95; font-style: italic;">// &lt;- Jangan simpan history tab</span>
+                )
+            navController.navigate(item.itemId, <span style="color: #89ddff;">null</span>, builder.build())
+            <span style="color: #89ddff;">true</span>
+        }
+    }
+}
+                </pre>
+            </div>
+          </div>
+
+          <div class="project-card__links">
+            <a href="javascript:void(0)" class="btn btn--sm btn--ghost">View Details</a>
+          </div>
+        </div>
+      </article>
+  </section>
+
+  <!-- THE LAB — Tech Stack -->
+  <section class="lab" id="lab">
+    <div class="section-header">
+      <span class="section-label">// 02</span>
+      <h2 class="section-title">THE LAB<span class="blink">_</span></h2>
+    </div>
+
+    <div class="lab__grid">
+      <div class="lab__category">
+        <div class="lab__category-header">
+          <span class="lab__num">01</span>
+          <h3>AI / LLM</h3>
+        </div>
+        <ul>
+          <li>OpenAI API</li>
+          <li>Gemini API</li>
+          <li>Claude (Anthropic)</li>
+          <li>YOLOv8</li>
+          <li>RAG Systems</li>
+          <li>LangChain / Ollama</li>
+        </ul>
+      </div>
+
+      <div class="lab__category lab__category--featured">
+        <div class="lab__category-header">
+          <span class="lab__num">02</span>
+          <h3>MAIN STACK</h3>
+        </div>
+        <ul>
+          <li>Python</li>
+          <li>OpenCV</li>
+          <li>Streamlit</li>
+          <li>FastAPI</li>
+          <li>Git / GitHub</li>
+          <li>AI Prompt Engineering</li>
+        </ul>
+      </div>
+
+      <div class="lab__category">
+        <div class="lab__category-header">
+          <span class="lab__num">03</span>
+          <h3>MOBILE & FRONTEND</h3>
+        </div>
+        <ul>
+          <li>Kotlin (Android)</li>
+          <li>Flutter / Dart</li>
+          <li>HTML / CSS / JS</li>
+          <li>React</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TERMINAL — Contact -->
+  <section class="terminal-section" id="contact">
+    <div class="section-header">
+      <span class="section-label">// 03</span>
+      <h2 class="section-title">TERMINAL<span class="blink">_</span></h2>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal__bar">
+        <div class="terminal__dots">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="terminal__title">quiiplle@portfolio:~</span>
+      </div>
+      <div class="terminal__body" id="terminal-body">
+        <div class="terminal__line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+        <div class="terminal__output">M. Rifki Haipal (quiiplle) — Creative AI Engineer & Indie Builder, Jakarta ID
+        </div>
+        <div class="terminal__line"><span class="t-prompt">$</span> <span class="t-cmd">cat contact.json</span></div>
+        <div class="terminal__output">
+          <div>EMAIL: <a href="mailto:quiiplle@gmail.com" class="t-link">quiiplle@gmail.com</a></div>
+          <div>GITHUB: <a href="https://github.com/einzeinn" class="t-link">github.com/einzeinn</a></div>
+          <div>CAKE: <a href="https://www.cake.me/me/quiiplle" class="t-link">cake.me/me/quiiplle</a></div>
+          <div>INSTAGRAM: <a href="https://www.instagram.com/quiiplle/" class="t-link">instagram.com/quiiplle</a></div>
+          <div>WHATSAPP: <a href="https://wa.me/+6285693002734" class="t-link">wa.me/+6285693002734</a></div>
+        </div>
+        <div class="terminal__line"><span class="t-prompt">$</span> <span class="t-cmd">cat status.txt</span></div>
+        <div class="terminal__output t-green">OPEN TO WORK — Full Time & Freelance · AI Engineer / Mobile Dev roles
+          preferred</div>
+        <div class="terminal__line terminal__line--active">
+          <span class="t-prompt">$</span>
+          <span class="t-input" id="t-input">&nbsp;</span>
+          <span class="t-cursor">█</span>
+        </div>
+      </div>
+      <a href="mailto:quiiplle@gmail.com" class="terminal__cta btn btn--primary">TRANSMIT MESSAGE</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__left">
+      <span class="footer__logo">quiiplle</span>
+      <span class="footer__copy">© 2026 M. Rifki Haipal. All rights reserved.</span>
+    </div>
+    <div class="footer__right">
+      <span>BUILT WITH</span>
+      <span class="footer__stack">HTML · CSS · JS · VIBES</span>
+    </div>
+  </footer>
+
+  <script src="js/animations.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
